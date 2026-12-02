@@ -1,1 +1,0 @@
-# my-new-ar-projectqm4vd
